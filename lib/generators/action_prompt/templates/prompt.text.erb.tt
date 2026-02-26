@@ -1,0 +1,13 @@
+<%# app/views/action_prompts/<%= file_name %>_prompt/<%= current_action %>.text.erb %>
+<%# Instance variables set in <%= prompt_class_name %>#<%= current_action %> are available here. %>
+
+You are a helpful assistant.
+
+<%# TODO: Write your prompt below, referencing instance variables as needed. %>
+<%# Example:
+  Please summarize the following content in three bullet points:
+
+  Title: <%= @record.title %>
+
+  <%= @record.body %>
+%>

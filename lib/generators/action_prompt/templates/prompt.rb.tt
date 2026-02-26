@@ -1,0 +1,18 @@
+# frozen_string_literal: true
+
+class <%= prompt_class_name %> < ActionPrompt::Base
+  # Set class-level defaults. These override the global config for this class.
+  # default model: "gpt-4o-mini", temperature: 0.7
+<% actions.each do |action| -%>
+
+  def <%= action %>
+    # Assign instance variables here; they will be available in the ERB template.
+    # e.g.  @record = some_argument
+
+    prompt(
+      # model: "gpt-4o-mini",
+      # temperature: 0.7
+    )
+  end
+<% end -%>
+end
